@@ -17,6 +17,9 @@ theme_set(theme_minimal(base_size = 12))
 url_datos <- paste0("https://raw.githubusercontent.com/",
                     "StivenSaldarriagaMayorga/Articulo_Regresion/main/datos.xlsx")
 
+# se utliza esta ruata ya que con esta se inicio el trabajo pero tambien podriamos
+# utilizar la ruta a mi github ya que el repositorio esta clonado
+
 archivo_temporal <- tempfile(fileext = ".xlsx")
 download.file(url_datos, archivo_temporal, mode = "wb", quiet = TRUE)
 datos <- as.data.frame(read_excel(archivo_temporal, sheet = 1))
